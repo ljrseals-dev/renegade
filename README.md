@@ -1,4 +1,4 @@
-# Renaissance Protocol
+# Renaissance Protocol Renegade
 
 **By Lewis James Seals Jr. and Laila Star Seals**
 
